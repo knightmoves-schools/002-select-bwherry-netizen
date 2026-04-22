@@ -1,1 +1,1 @@
--- Add your SQL here
+SELECT PRODUCT_NAME, PRICE FROM Grocery;
